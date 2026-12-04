@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "backend": "tensorflow",
+  "train_size": 45000,
+  "val_size": 5000,
+  "baseline_val": {
+    "accuracy": 0.6742,
+    "precision": 0.6864939436546789,
+    "recall": 0.6741999999999999,
+    "f1": 0.6727203442897994
+  },
+  "improved_val": {
+    "accuracy": 0.9542,
+    "precision": 0.954507626319969,
+    "recall": 0.9541999999999999,
+    "f1": 0.9543079448852166
+  },
+  "baseline_params": 167562,
+  "improved_params": 11183562,
+  "improved_epochs": 80,
+  "selected": "improved",
+  "test_accuracy_selected": 0.9542,
+  "per_class_f1": {
+    "airplane": 0.9602385685884692,
+    "automobile": 0.9739478957915831,
+    "bird": 0.9322548028311426,
+    "cat": 0.9015748031496063,
+    "deer": 0.955044955044955,
+    "dog": 0.9194029850746268,
+    "frog": 0.9759036144578314,
+    "horse": 0.9688442211055276,
+    "ship": 0.9809428284854563,
+    "truck": 0.9749247743229689
+  },
+  "top_confusions": [
+    [
+      "dog",
+      "cat",
+      26
+    ],
+    [
+      "cat",
+      "dog",
+      23
+    ],
+    [
+      "bird",
+      "cat",
+      10
+    ]
+  ]
+}
